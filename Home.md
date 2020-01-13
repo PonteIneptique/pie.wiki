@@ -15,3 +15,5 @@ if freeze_embeddings:
                  param.requires_grad = False
              print ("Froze Layer: ", layer_idx)
 ```
+
+https://github.com/huggingface/transformers/issues/400
